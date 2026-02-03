@@ -1,13 +1,13 @@
 # Ajay Gopi
 
-Applied Computer Vision Researcher | Edge ML Specialist | Production Systems @ Scale
-
-Currently pursuing M.S. in AI at RIT (3.96 GPA) • 5+ years production ML experience • 1,000+ edge deployments
+Applied Computer Vision Researcher | Edge ML Specialist 
+Currently pursuing M.S. in AI at RIT (3.96 GPA) • 5+ years production ML experience
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ajay--naidu--96.github.io-3b82f6?style=flat-square)](https://ajay-naidu-96.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/your-profile)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Proof_I_code_without_LLMs-FFA116?style=flat-square&logo=leetcode)](https://leetcode.com/your-profile)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail)](mailto:your.email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/ajaynaidu96)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode)](https://leetcode.com/u/ajaynaidu96/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/ajay-naidu-96)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail)](mailto:ajaynaidu96@outlook.com)
 
 ---
 
@@ -57,5 +57,3 @@ Currently pursuing M.S. in AI at RIT (3.96 GPA) • 5+ years production ML exper
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logoColor=white)
-
----
